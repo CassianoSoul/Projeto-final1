@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Montar Dieta</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🥗 Montar Dieta Inteligente</h1>
+  <a class="voltar" href="index.html">← Voltar</a>
+</header>
+
+<main class="montar">
+
+  <div class="card">
+
+    <h2>🎯 Objetivo</h2>
+
+    <select id="objetivo">
+      <option value="emagrecer">Emagrecer</option>
+      <option value="manter">Manter peso</option>
+      <option value="ganhar">Ganhar massa</option>
+    </select>
+
+  </div>
+
+  <div class="foods">
+
+    <label><input type="checkbox" value="Frango"> Frango</label>
+    <label><input type="checkbox" value="Arroz"> Arroz</label>
+    <label><input type="checkbox" value="Ovo"> Ovo</label>
+    <label><input type="checkbox" value="Batata Doce"> Batata Doce</label>
+    <label><input type="checkbox" value="Banana"> Banana</label>
+    <label><input type="checkbox" value="Aveia"> Aveia</label>
+    <label><input type="checkbox" value="Feijão"> Feijão</label>
+
+  </div>
+
+  <button onclick="montarDieta()">
+    Gerar dieta inteligente
+  </button>
+
+  <div id="resultado"></div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
